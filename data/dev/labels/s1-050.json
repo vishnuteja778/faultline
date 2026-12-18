@@ -1,0 +1,9 @@
+{
+ "root_cause": "rates",
+ "fault": {
+  "kind": "errors",
+  "share": 0.47
+ },
+ "decoy": {},
+ "injected_at": 8.0
+}

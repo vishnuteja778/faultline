@@ -1,0 +1,13 @@
+{
+ "root_cause": "rates",
+ "fault": {
+  "kind": "memory_leak",
+  "mb": 1.0,
+  "ms_per_mb": 3.5
+ },
+ "decoy": {
+  "service": "shipping",
+  "ms": 18
+ },
+ "injected_at": 8.0
+}

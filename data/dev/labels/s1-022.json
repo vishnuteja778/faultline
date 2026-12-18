@@ -1,0 +1,9 @@
+{
+ "root_cause": "checkout",
+ "fault": {
+  "kind": "errors",
+  "share": 0.37
+ },
+ "decoy": {},
+ "injected_at": 8.0
+}

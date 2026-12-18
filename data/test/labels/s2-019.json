@@ -1,0 +1,9 @@
+{
+ "root_cause": "checkout",
+ "fault": {
+  "kind": "bad_endpoint",
+  "dep": "shipping"
+ },
+ "decoy": {},
+ "injected_at": 8.0
+}

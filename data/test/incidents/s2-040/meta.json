@@ -1,0 +1,20 @@
+{
+ "id": "s2-040",
+ "healthy_until": 7,
+ "alert_at": 9.925,
+ "ends_at": 17.0,
+ "deploys": [
+  {
+   "t": 7.9,
+   "service": "payment"
+  },
+  {
+   "t": 8.3,
+   "service": "fraud"
+  },
+  {
+   "t": 8.7,
+   "service": "session-store"
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "root_cause": "inventory",
+ "fault": {
+  "kind": "errors",
+  "share": 0.65
+ },
+ "decoy": {
+  "service": "fraud",
+  "ms": 16
+ },
+ "injected_at": 8.0
+}

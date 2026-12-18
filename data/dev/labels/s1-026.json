@@ -1,0 +1,12 @@
+{
+ "root_cause": "checkout",
+ "fault": {
+  "kind": "bad_endpoint",
+  "dep": "payment"
+ },
+ "decoy": {
+  "service": "fraud",
+  "ms": 25
+ },
+ "injected_at": 8.0
+}

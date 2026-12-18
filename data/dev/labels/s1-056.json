@@ -1,0 +1,13 @@
+{
+ "root_cause": "ledger",
+ "fault": {
+  "kind": "latency",
+  "ms": 115,
+  "share": 0.79
+ },
+ "decoy": {
+  "service": "checkout",
+  "ms": 25
+ },
+ "injected_at": 8.0
+}

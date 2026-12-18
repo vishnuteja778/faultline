@@ -1,0 +1,13 @@
+{
+ "root_cause": "stock-db",
+ "fault": {
+  "kind": "latency",
+  "ms": 145,
+  "share": 0.57
+ },
+ "decoy": {
+  "service": "cart",
+  "ms": 10
+ },
+ "injected_at": 8.0
+}

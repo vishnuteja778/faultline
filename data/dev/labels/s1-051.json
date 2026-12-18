@@ -1,0 +1,11 @@
+{
+ "root_cause": "stock-db",
+ "fault": {
+  "kind": "crash"
+ },
+ "decoy": {
+  "service": "shipping",
+  "ms": 20
+ },
+ "injected_at": 8.0
+}

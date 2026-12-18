@@ -1,0 +1,13 @@
+{
+ "root_cause": "shipping",
+ "fault": {
+  "kind": "tight_timeout",
+  "dep": "rates",
+  "ms": 8
+ },
+ "decoy": {
+  "service": "session-store",
+  "ms": 23
+ },
+ "injected_at": 8.0
+}

@@ -1,0 +1,12 @@
+{
+ "root_cause": "cart",
+ "fault": {
+  "kind": "errors",
+  "share": 0.31
+ },
+ "decoy": {
+  "service": "inventory",
+  "ms": 17
+ },
+ "injected_at": 8.0
+}

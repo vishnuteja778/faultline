@@ -1,0 +1,13 @@
+{
+ "root_cause": "rates",
+ "fault": {
+  "kind": "latency",
+  "ms": 242,
+  "share": 0.45
+ },
+ "decoy": {
+  "service": "fraud",
+  "ms": 17
+ },
+ "injected_at": 8.0
+}

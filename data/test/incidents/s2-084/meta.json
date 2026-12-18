@@ -1,0 +1,16 @@
+{
+ "id": "s2-084",
+ "healthy_until": 7,
+ "alert_at": 9.927,
+ "ends_at": 17.0,
+ "deploys": [
+  {
+   "t": 7.9,
+   "service": "fraud"
+  },
+  {
+   "t": 8.6,
+   "service": "checkout"
+  }
+ ]
+}

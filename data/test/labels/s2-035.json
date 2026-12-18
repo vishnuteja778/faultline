@@ -1,0 +1,10 @@
+{
+ "root_cause": "cart",
+ "fault": {
+  "kind": "latency",
+  "ms": 200,
+  "share": 0.69
+ },
+ "decoy": {},
+ "injected_at": 8.0
+}

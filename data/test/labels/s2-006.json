@@ -1,0 +1,10 @@
+{
+ "root_cause": "cart",
+ "fault": {
+  "kind": "tight_timeout",
+  "dep": "session-store",
+  "ms": 3
+ },
+ "decoy": {},
+ "injected_at": 8.0
+}

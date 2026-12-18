@@ -1,0 +1,13 @@
+{
+ "root_cause": "search",
+ "fault": {
+  "kind": "latency",
+  "ms": 229,
+  "share": 0.92
+ },
+ "decoy": {
+  "service": "ledger",
+  "ms": 11
+ },
+ "injected_at": 8.0
+}

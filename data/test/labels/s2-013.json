@@ -1,0 +1,10 @@
+{
+ "root_cause": "shipping",
+ "fault": {
+  "kind": "tight_timeout",
+  "dep": "rates",
+  "ms": 7
+ },
+ "decoy": {},
+ "injected_at": 8.0
+}

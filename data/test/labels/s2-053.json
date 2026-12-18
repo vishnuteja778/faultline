@@ -1,0 +1,10 @@
+{
+ "root_cause": "session-store",
+ "fault": {
+  "kind": "memory_leak",
+  "mb": 0.5,
+  "ms_per_mb": 3.0
+ },
+ "decoy": {},
+ "injected_at": 8.0
+}

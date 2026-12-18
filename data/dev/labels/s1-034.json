@@ -1,0 +1,13 @@
+{
+ "root_cause": "catalog",
+ "fault": {
+  "kind": "tight_timeout",
+  "dep": "pricing",
+  "ms": 4
+ },
+ "decoy": {
+  "service": "pricing",
+  "ms": 11
+ },
+ "injected_at": 8.0
+}

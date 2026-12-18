@@ -1,0 +1,13 @@
+{
+ "root_cause": "pricing",
+ "fault": {
+  "kind": "latency",
+  "ms": 272,
+  "share": 0.72
+ },
+ "decoy": {
+  "service": "ledger",
+  "ms": 18
+ },
+ "injected_at": 8.0
+}

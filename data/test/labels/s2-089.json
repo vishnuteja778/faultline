@@ -1,0 +1,9 @@
+{
+ "root_cause": "shipping",
+ "fault": {
+  "kind": "bad_endpoint",
+  "dep": "rates"
+ },
+ "decoy": {},
+ "injected_at": 8.0
+}

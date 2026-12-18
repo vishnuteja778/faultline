@@ -1,0 +1,7 @@
+{
+ "id": "s2-008",
+ "healthy_until": 7,
+ "alert_at": 9.896,
+ "ends_at": 17.0,
+ "deploys": []
+}

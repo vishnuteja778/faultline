@@ -1,0 +1,107 @@
+{
+ "newest-deploy": {
+  "n": 94,
+  "top1": 50,
+  "top3": 87,
+  "by_fault": {
+   "latency": [
+    4,
+    15
+   ],
+   "errors": [
+    3,
+    15
+   ],
+   "crash": [
+    7,
+    15
+   ],
+   "blocked_loop": [
+    3,
+    6
+   ],
+   "memory_leak": [
+    8,
+    13
+   ],
+   "bad_endpoint": [
+    12,
+    15
+   ],
+   "tight_timeout": [
+    13,
+    15
+   ]
+  }
+ },
+ "loudest": {
+  "n": 94,
+  "top1": 60,
+  "top3": 80,
+  "by_fault": {
+   "latency": [
+    15,
+    15
+   ],
+   "errors": [
+    4,
+    15
+   ],
+   "crash": [
+    15,
+    15
+   ],
+   "blocked_loop": [
+    4,
+    6
+   ],
+   "memory_leak": [
+    12,
+    13
+   ],
+   "bad_endpoint": [
+    9,
+    15
+   ],
+   "tight_timeout": [
+    1,
+    15
+   ]
+  }
+ },
+ "blame-graph": {
+  "n": 94,
+  "top1": 64,
+  "top3": 92,
+  "by_fault": {
+   "latency": [
+    12,
+    15
+   ],
+   "errors": [
+    5,
+    15
+   ],
+   "crash": [
+    15,
+    15
+   ],
+   "blocked_loop": [
+    1,
+    6
+   ],
+   "memory_leak": [
+    8,
+    13
+   ],
+   "bad_endpoint": [
+    14,
+    15
+   ],
+   "tight_timeout": [
+    9,
+    15
+   ]
+  }
+ }
+}

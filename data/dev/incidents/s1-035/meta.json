@@ -1,0 +1,16 @@
+{
+ "id": "s1-035",
+ "healthy_until": 7,
+ "alert_at": 11.932,
+ "ends_at": 17.0,
+ "deploys": [
+  {
+   "t": 7.8,
+   "service": "gateway"
+  },
+  {
+   "t": 7.9,
+   "service": "catalog"
+  }
+ ]
+}

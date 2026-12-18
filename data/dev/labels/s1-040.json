@@ -1,0 +1,12 @@
+{
+ "root_cause": "shipping",
+ "fault": {
+  "kind": "bad_endpoint",
+  "dep": "rates"
+ },
+ "decoy": {
+  "service": "stock-db",
+  "ms": 13
+ },
+ "injected_at": 8.0
+}

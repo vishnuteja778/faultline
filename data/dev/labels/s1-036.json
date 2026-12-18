@@ -1,0 +1,9 @@
+{
+ "root_cause": "search",
+ "fault": {
+  "kind": "errors",
+  "share": 0.67
+ },
+ "decoy": {},
+ "injected_at": 8.0
+}

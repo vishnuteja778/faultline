@@ -1,0 +1,13 @@
+{
+ "root_cause": "payment",
+ "fault": {
+  "kind": "tight_timeout",
+  "dep": "fraud",
+  "ms": 14
+ },
+ "decoy": {
+  "service": "rates",
+  "ms": 11
+ },
+ "injected_at": 8.0
+}

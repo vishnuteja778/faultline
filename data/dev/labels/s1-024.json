@@ -1,0 +1,9 @@
+{
+ "root_cause": "pricing",
+ "fault": {
+  "kind": "blocked_loop",
+  "ms": 28
+ },
+ "decoy": {},
+ "injected_at": 8.0
+}

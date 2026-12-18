@@ -1,0 +1,12 @@
+{
+ "id": "s2-057",
+ "healthy_until": 7,
+ "alert_at": 9.92,
+ "ends_at": 17.0,
+ "deploys": [
+  {
+   "t": 9.5,
+   "service": "cart"
+  }
+ ]
+}

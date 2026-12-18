@@ -1,0 +1,12 @@
+{
+ "root_cause": "shipping",
+ "fault": {
+  "kind": "errors",
+  "share": 0.24
+ },
+ "decoy": {
+  "service": "pricing",
+  "ms": 16
+ },
+ "injected_at": 8.0
+}

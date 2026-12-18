@@ -1,0 +1,13 @@
+{
+ "root_cause": "catalog",
+ "fault": {
+  "kind": "memory_leak",
+  "mb": 1.0,
+  "ms_per_mb": 3.2
+ },
+ "decoy": {
+  "service": "ledger",
+  "ms": 13
+ },
+ "injected_at": 8.0
+}

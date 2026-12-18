@@ -1,0 +1,12 @@
+{
+ "root_cause": "pricing",
+ "fault": {
+  "kind": "blocked_loop",
+  "ms": 35
+ },
+ "decoy": {
+  "service": "session-store",
+  "ms": 9
+ },
+ "injected_at": 8.0
+}

@@ -1,0 +1,11 @@
+{
+ "root_cause": "pricing",
+ "fault": {
+  "kind": "crash"
+ },
+ "decoy": {
+  "service": "gateway",
+  "ms": 8
+ },
+ "injected_at": 8.0
+}

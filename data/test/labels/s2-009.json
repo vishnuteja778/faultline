@@ -1,0 +1,8 @@
+{
+ "root_cause": "shipping",
+ "fault": {
+  "kind": "crash"
+ },
+ "decoy": {},
+ "injected_at": 8.0
+}

@@ -1,0 +1,10 @@
+{
+ "root_cause": "session-store",
+ "fault": {
+  "kind": "latency",
+  "ms": 109,
+  "share": 0.61
+ },
+ "decoy": {},
+ "injected_at": 8.0
+}

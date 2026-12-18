@@ -1,0 +1,16 @@
+{
+ "id": "s1-033",
+ "healthy_until": 7,
+ "alert_at": 9.894,
+ "ends_at": 17.0,
+ "deploys": [
+  {
+   "t": 5.8,
+   "service": "payment"
+  },
+  {
+   "t": 7.9,
+   "service": "shipping"
+  }
+ ]
+}

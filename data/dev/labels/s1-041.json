@@ -1,0 +1,10 @@
+{
+ "root_cause": "inventory",
+ "fault": {
+  "kind": "tight_timeout",
+  "dep": "stock-db",
+  "ms": 8
+ },
+ "decoy": {},
+ "injected_at": 8.0
+}

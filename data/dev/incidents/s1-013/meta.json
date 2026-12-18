@@ -1,0 +1,20 @@
+{
+ "id": "s1-013",
+ "healthy_until": 7,
+ "alert_at": 9.873,
+ "ends_at": 17.0,
+ "deploys": [
+  {
+   "t": 4.0,
+   "service": "rates"
+  },
+  {
+   "t": 6.7,
+   "service": "search"
+  },
+  {
+   "t": 7.9,
+   "service": "catalog"
+  }
+ ]
+}

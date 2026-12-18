@@ -1,0 +1,10 @@
+{
+ "root_cause": "shipping",
+ "fault": {
+  "kind": "latency",
+  "ms": 211,
+  "share": 0.62
+ },
+ "decoy": {},
+ "injected_at": 8.0
+}

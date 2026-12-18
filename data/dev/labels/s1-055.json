@@ -1,0 +1,10 @@
+{
+ "root_cause": "payment",
+ "fault": {
+  "kind": "tight_timeout",
+  "dep": "ledger",
+  "ms": 6
+ },
+ "decoy": {},
+ "injected_at": 8.0
+}

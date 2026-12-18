@@ -1,0 +1,10 @@
+{
+ "root_cause": "rates",
+ "fault": {
+  "kind": "memory_leak",
+  "mb": 1.0,
+  "ms_per_mb": 2.6
+ },
+ "decoy": {},
+ "injected_at": 8.0
+}

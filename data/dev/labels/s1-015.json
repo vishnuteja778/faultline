@@ -1,0 +1,12 @@
+{
+ "root_cause": "session-store",
+ "fault": {
+  "kind": "errors",
+  "share": 0.24
+ },
+ "decoy": {
+  "service": "cart",
+  "ms": 17
+ },
+ "injected_at": 8.0
+}

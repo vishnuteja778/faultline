@@ -1,0 +1,12 @@
+{
+ "root_cause": "payment",
+ "fault": {
+  "kind": "errors",
+  "share": 0.16
+ },
+ "decoy": {
+  "service": "fraud",
+  "ms": 18
+ },
+ "injected_at": 8.0
+}

@@ -1,0 +1,12 @@
+{
+ "root_cause": "payment",
+ "fault": {
+  "kind": "bad_endpoint",
+  "dep": "fraud"
+ },
+ "decoy": {
+  "service": "ledger",
+  "ms": 15
+ },
+ "injected_at": 8.0
+}

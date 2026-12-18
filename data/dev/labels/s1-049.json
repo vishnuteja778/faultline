@@ -1,0 +1,10 @@
+{
+ "root_cause": "ledger",
+ "fault": {
+  "kind": "latency",
+  "ms": 191,
+  "share": 0.42
+ },
+ "decoy": {},
+ "injected_at": 8.0
+}

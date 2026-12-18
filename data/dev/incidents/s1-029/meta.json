@@ -1,0 +1,16 @@
+{
+ "id": "s1-029",
+ "healthy_until": 7,
+ "alert_at": 10.938,
+ "ends_at": 17.0,
+ "deploys": [
+  {
+   "t": 6.4,
+   "service": "rates"
+  },
+  {
+   "t": 9.3,
+   "service": "checkout"
+  }
+ ]
+}

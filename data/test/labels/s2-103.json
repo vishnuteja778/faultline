@@ -1,0 +1,12 @@
+{
+ "root_cause": "catalog",
+ "fault": {
+  "kind": "bad_endpoint",
+  "dep": "pricing"
+ },
+ "decoy": {
+  "service": "search",
+  "ms": 21
+ },
+ "injected_at": 8.0
+}

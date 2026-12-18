@@ -1,0 +1,9 @@
+{
+ "root_cause": "inventory",
+ "fault": {
+  "kind": "blocked_loop",
+  "ms": 41
+ },
+ "decoy": {},
+ "injected_at": 8.0
+}

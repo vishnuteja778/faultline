@@ -1,0 +1,9 @@
+{
+ "root_cause": "payment",
+ "fault": {
+  "kind": "bad_endpoint",
+  "dep": "ledger"
+ },
+ "decoy": {},
+ "injected_at": 8.0
+}

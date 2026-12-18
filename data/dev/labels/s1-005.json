@@ -1,0 +1,12 @@
+{
+ "root_cause": "cart",
+ "fault": {
+  "kind": "bad_endpoint",
+  "dep": "pricing"
+ },
+ "decoy": {
+  "service": "rates",
+  "ms": 13
+ },
+ "injected_at": 8.0
+}

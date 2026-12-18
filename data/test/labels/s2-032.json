@@ -1,0 +1,13 @@
+{
+ "root_cause": "search",
+ "fault": {
+  "kind": "memory_leak",
+  "mb": 1.0,
+  "ms_per_mb": 3.3
+ },
+ "decoy": {
+  "service": "cart",
+  "ms": 11
+ },
+ "injected_at": 8.0
+}

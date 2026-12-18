@@ -1,0 +1,9 @@
+{
+ "root_cause": "shipping",
+ "fault": {
+  "kind": "blocked_loop",
+  "ms": 29
+ },
+ "decoy": {},
+ "injected_at": 8.0
+}

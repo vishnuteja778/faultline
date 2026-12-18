@@ -1,0 +1,12 @@
+{
+ "root_cause": "payment",
+ "fault": {
+  "kind": "bad_endpoint",
+  "dep": "fraud"
+ },
+ "decoy": {
+  "service": "stock-db",
+  "ms": 19
+ },
+ "injected_at": 8.0
+}

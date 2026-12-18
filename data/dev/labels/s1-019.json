@@ -1,0 +1,9 @@
+{
+ "root_cause": "catalog",
+ "fault": {
+  "kind": "bad_endpoint",
+  "dep": "search"
+ },
+ "decoy": {},
+ "injected_at": 8.0
+}

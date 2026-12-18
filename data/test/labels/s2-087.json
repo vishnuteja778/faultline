@@ -1,0 +1,9 @@
+{
+ "root_cause": "checkout",
+ "fault": {
+  "kind": "blocked_loop",
+  "ms": 45
+ },
+ "decoy": {},
+ "injected_at": 8.0
+}

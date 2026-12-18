@@ -1,0 +1,16 @@
+{
+ "id": "s1-036",
+ "healthy_until": 7,
+ "alert_at": 9.917,
+ "ends_at": 17.0,
+ "deploys": [
+  {
+   "t": 6.5,
+   "service": "catalog"
+  },
+  {
+   "t": 6.9,
+   "service": "stock-db"
+  }
+ ]
+}

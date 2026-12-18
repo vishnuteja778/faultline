@@ -1,0 +1,12 @@
+{
+ "root_cause": "ledger",
+ "fault": {
+  "kind": "errors",
+  "share": 0.45
+ },
+ "decoy": {
+  "service": "search",
+  "ms": 19
+ },
+ "injected_at": 8.0
+}

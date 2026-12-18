@@ -1,0 +1,9 @@
+{
+ "root_cause": "inventory",
+ "fault": {
+  "kind": "errors",
+  "share": 0.3
+ },
+ "decoy": {},
+ "injected_at": 8.0
+}

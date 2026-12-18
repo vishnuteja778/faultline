@@ -1,0 +1,13 @@
+{
+ "root_cause": "fraud",
+ "fault": {
+  "kind": "memory_leak",
+  "mb": 0.5,
+  "ms_per_mb": 3.3
+ },
+ "decoy": {
+  "service": "gateway",
+  "ms": 21
+ },
+ "injected_at": 8.0
+}

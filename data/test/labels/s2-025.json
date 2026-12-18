@@ -1,0 +1,10 @@
+{
+ "root_cause": "payment",
+ "fault": {
+  "kind": "memory_leak",
+  "mb": 1.0,
+  "ms_per_mb": 4.0
+ },
+ "decoy": {},
+ "injected_at": 8.0
+}

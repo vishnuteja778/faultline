@@ -1,0 +1,13 @@
+{
+ "root_cause": "inventory",
+ "fault": {
+  "kind": "latency",
+  "ms": 256,
+  "share": 0.64
+ },
+ "decoy": {
+  "service": "search",
+  "ms": 23
+ },
+ "injected_at": 8.0
+}

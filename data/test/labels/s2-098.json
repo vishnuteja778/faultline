@@ -1,0 +1,10 @@
+{
+ "root_cause": "inventory",
+ "fault": {
+  "kind": "latency",
+  "ms": 280,
+  "share": 0.67
+ },
+ "decoy": {},
+ "injected_at": 8.0
+}

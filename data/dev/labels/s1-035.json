@@ -1,0 +1,13 @@
+{
+ "root_cause": "catalog",
+ "fault": {
+  "kind": "latency",
+  "ms": 125,
+  "share": 0.6
+ },
+ "decoy": {
+  "service": "cart",
+  "ms": 24
+ },
+ "injected_at": 8.0
+}

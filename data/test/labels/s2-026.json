@@ -1,0 +1,12 @@
+{
+ "root_cause": "checkout",
+ "fault": {
+  "kind": "bad_endpoint",
+  "dep": "cart"
+ },
+ "decoy": {
+  "service": "stock-db",
+  "ms": 10
+ },
+ "injected_at": 8.0
+}

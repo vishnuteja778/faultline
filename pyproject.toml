@@ -1,0 +1,29 @@
+[project]
+name = "faultline"
+version = "0.1.0"
+description = "Root-cause analysis for microservice outages, measured on failures injected into real running services"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["aiohttp>=3.9", "psutil>=5.9", "pydantic>=2.6", "httpx>=0.27"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.5"]
+
+[project.scripts]
+faultline = "faultline.cli:main"
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["faultline"]
+
+[tool.setuptools.package-data]
+faultline = ["demo.html"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]

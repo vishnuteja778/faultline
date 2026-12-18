@@ -1,0 +1,13 @@
+{
+ "root_cause": "payment",
+ "fault": {
+  "kind": "memory_leak",
+  "mb": 0.5,
+  "ms_per_mb": 2.3
+ },
+ "decoy": {
+  "service": "pricing",
+  "ms": 16
+ },
+ "injected_at": 8.0
+}

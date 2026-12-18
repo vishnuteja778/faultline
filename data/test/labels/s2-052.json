@@ -1,0 +1,9 @@
+{
+ "root_cause": "cart",
+ "fault": {
+  "kind": "blocked_loop",
+  "ms": 25
+ },
+ "decoy": {},
+ "injected_at": 8.0
+}

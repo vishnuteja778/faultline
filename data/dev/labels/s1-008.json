@@ -1,0 +1,9 @@
+{
+ "root_cause": "session-store",
+ "fault": {
+  "kind": "errors",
+  "share": 0.66
+ },
+ "decoy": {},
+ "injected_at": 8.0
+}

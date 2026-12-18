@@ -1,0 +1,12 @@
+{
+ "id": "s1-064",
+ "healthy_until": 7,
+ "alert_at": 9.916,
+ "ends_at": 17.0,
+ "deploys": [
+  {
+   "t": 7.4,
+   "service": "fraud"
+  }
+ ]
+}

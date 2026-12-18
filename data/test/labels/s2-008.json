@@ -1,0 +1,9 @@
+{
+ "root_cause": "pricing",
+ "fault": {
+  "kind": "errors",
+  "share": 0.38
+ },
+ "decoy": {},
+ "injected_at": 8.0
+}

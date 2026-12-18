@@ -1,0 +1,11 @@
+{
+ "root_cause": "session-store",
+ "fault": {
+  "kind": "crash"
+ },
+ "decoy": {
+  "service": "stock-db",
+  "ms": 23
+ },
+ "injected_at": 8.0
+}

@@ -1,0 +1,12 @@
+{
+ "root_cause": "cart",
+ "fault": {
+  "kind": "bad_endpoint",
+  "dep": "session-store"
+ },
+ "decoy": {
+  "service": "session-store",
+  "ms": 15
+ },
+ "injected_at": 8.0
+}

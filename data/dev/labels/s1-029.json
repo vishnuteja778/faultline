@@ -1,0 +1,9 @@
+{
+ "root_cause": "shipping",
+ "fault": {
+  "kind": "errors",
+  "share": 0.46
+ },
+ "decoy": {},
+ "injected_at": 8.0
+}

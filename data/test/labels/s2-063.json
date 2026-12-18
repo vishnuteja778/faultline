@@ -1,0 +1,10 @@
+{
+ "root_cause": "search",
+ "fault": {
+  "kind": "latency",
+  "ms": 239,
+  "share": 0.8
+ },
+ "decoy": {},
+ "injected_at": 8.0
+}

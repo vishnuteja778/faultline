@@ -1,0 +1,10 @@
+{
+ "root_cause": "catalog",
+ "fault": {
+  "kind": "tight_timeout",
+  "dep": "search",
+  "ms": 15
+ },
+ "decoy": {},
+ "injected_at": 8.0
+}
